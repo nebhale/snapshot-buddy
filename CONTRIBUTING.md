@@ -66,8 +66,9 @@ temporary data is separate from any deployment.
 Submit changes through a pull request. Source and both container architecture
 checks must pass; a second-person approval is not required. Squash merges should
 use a concise, capitalized imperative subject without a trailing period and a
-body explaining motivation or tradeoffs when needed. Dependabot updates are
-reviewed manually; compatible updates are grouped weekly by ecosystem.
+body explaining motivation or tradeoffs when needed. Dependabot checks for
+updates at 9 a.m. Pacific each weekday and groups compatible updates by
+ecosystem. Review these pull requests manually.
 
 ## Release
 
