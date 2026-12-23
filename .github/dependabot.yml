@@ -4,7 +4,7 @@ updates:
     directory: /
     schedule:
       interval: daily
-      time: "09:00"
+      time: "03:00"
       timezone: America/Los_Angeles
     groups:
       go-compatible:
@@ -14,7 +14,7 @@ updates:
     directory: /
     schedule:
       interval: daily
-      time: "09:00"
+      time: "03:00"
       timezone: America/Los_Angeles
     groups:
       docker-compatible:
@@ -24,7 +24,7 @@ updates:
     directory: /
     schedule:
       interval: daily
-      time: "09:00"
+      time: "03:00"
       timezone: America/Los_Angeles
     groups:
       actions-compatible:
